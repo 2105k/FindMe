@@ -1,4 +1,4 @@
-<h1 align="center">Find Me</h1>
+<h1 align="center">Find Me (Early Preview)</h1>
 
 <p align="center">Location simulation, redefined.</p>
 
